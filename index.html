@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APR &amp; EAR | Basics</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="site-name" href="index.html">APR &amp; EAR</a>
+      <nav aria-label="Main navigation">
+        <ul class="site-links">
+          <li><a href="index.html" aria-current="page">Basics</a></li>
+          <li><a href="credit-cards.html">Credit Cards</a></li>
+          <li><a href="investments.html">Investments</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="panel intro">
+      <h1>APR and EAR, explained.</h1>
+      <!-- ChatGPT helped with descriptions of APR and compounding on this page. -->
+      <p class="lead">A 12% APR can produce 12.68% growth in a year. The compounding schedule explains the difference.</p>
+      <button type="button" id="graph-button" aria-controls="graph" aria-expanded="false" hidden>Show graph</button>
+      <figure class="graph" id="graph">
+        <img src="assets/basics-rates.png" srcset="assets/basics-rates@2x.png 2x"
+          width="640" height="400" alt="At 12% APR, the rate per period is 12% annually, 6% semiannually, 3% quarterly, or 1% monthly.">
+        <figcaption>The same quoted APR divided across different numbers of periods.</figcaption>
+      </figure>
+    </header>
+
+    <div class="page-layout">
+      <nav class="panel page-nav" aria-labelledby="contents-heading">
+        <h2 id="contents-heading">On this page</h2>
+        <ul>
+          <li><a href="#apr">What APR tells you</a></li>
+          <li><a href="#ear">What EAR tells you</a></li>
+          <li><a href="#reverse">Going back to a period rate</a></li>
+        </ul>
+      </nav>
+
+      <article class="panel lesson" aria-label="APR and EAR basics">
+        <section id="apr">
+          <h2>What APR tells you</h2>
+          <p>Start with the interest applied each period. If the rate is 1% per month, multiplying by 12 gives a quoted annual percentage rate (APR) of 12%.</p>
+          <p class="formula">Periodic rate = APR ÷ m</p>
+          <p><var>m</var> is the number of compounding periods per year. With monthly compounding, 0.12 ÷ 12 = 0.01, or 1% per month.</p>
+        </section>
+
+        <section id="ear">
+          <h2>What EAR tells you</h2>
+          <p>The effective annual rate (EAR) measures how much the balance changes in one year after compounding. In the $100 example, the first month adds $1.00. The second month applies 1% to $101.00 and adds $1.01.</p>
+          <p class="formula">EAR = (1 + APR ÷ m)<sup>m</sup> − 1</p>
+          <p>The 1.01 is the monthly balance multiplier. Apply it 12 times, then subtract 1 to remove the starting amount from the growth factor.</p>
+          <p class="calculation">(1.01)<sup>12</sup> − 1 ≈ 0.126825 ≈ 12.68%</p>
+          <p>The $100 balance becomes $112.68. At the same 12% APR with annual compounding, one interest credit brings it to $112.00.</p>
+        </section>
+
+        <section id="reverse">
+          <h2>Going back to a period rate</h2>
+          <p>When EAR is the starting point, take the <var>m</var>th root of the annual growth factor. With an EAR of 12%, the equivalent monthly rate is about 0.95%.</p>
+          <p class="formula">Periodic rate = (1 + EAR)<sup>1/m</sup> − 1</p>
+          <p>Next, follow the same idea through a <a href="credit-cards.html">credit-card balance</a> or a <a href="investments.html">fixed-rate investment</a>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="wrap site-footer">
+    <!-- ChatGPT helped with finding adequate site sources. -->
+    <p>Worked example adapted from <a href="https://people.stern.nyu.edu/ashapiro/courses/B01.231103/FFL02.pdf#page=11">NYU Stern’s Foundations of Finance notes</a>. Formula reference from <a href="https://www.investopedia.com/terms/e/effectiveinterest.asp">Investopedia</a>.</p>
+  </footer>
+</body>
+</html>

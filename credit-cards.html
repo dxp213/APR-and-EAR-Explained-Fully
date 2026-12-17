@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APR &amp; EAR | Credit Cards</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- AI assistance: I drafted the page markup but ChatGPT formatted the sourced calculation and media. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="site-name" href="index.html">APR &amp; EAR</a>
+      <nav aria-label="Main navigation">
+        <ul class="site-links">
+          <li><a href="index.html">Basics</a></li>
+          <li><a href="credit-cards.html" aria-current="page">Credit Cards</a></li>
+          <li><a href="investments.html">Investments</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="panel intro">
+      <h1>Credit-card interest.</h1>
+      <p class="lead">What happens when interest keeps adding to the balance you carry?</p>
+      <button type="button" id="graph-button" aria-controls="graph" aria-expanded="false" hidden>Show graph</button>
+      <figure class="graph" id="graph">
+        <img src="assets/card-balance.png" srcset="assets/card-balance@2x.png 2x"
+          width="640" height="400" alt="A $1,000 balance grows to $1,195.62 after 12 months at 1.5% per month.">
+        <figcaption>Classroom example with a fixed rate and no payments, new purchases, or fees.</figcaption>
+      </figure>
+    </header>
+
+    <div class="page-layout">
+      <nav class="panel page-nav" aria-labelledby="contents-heading">
+        <h2 id="contents-heading">On this page</h2>
+        <ul>
+          <li><a href="#balance">A balance carried for a year</a></li>
+          <li><a href="#statement">How card statements work</a></li>
+          <li><a href="#animation">Watch the balance grow</a></li>
+        </ul>
+      </nav>
+
+      <article class="panel lesson" aria-label="Credit-card interest examples">
+        <section id="balance">
+          <h2>A balance carried for a year</h2>
+          <p>In the textbook example, a $1,000 balance accrues 1.5% a month. The nominal APR is 1.5% × 12 = 18%. After the first month, a $15 interest charge brings the balance to $1,015. The next month’s interest is calculated on that new balance.</p>
+          <p class="formula">$1,000 × (1.015)<sup>12</sup> ≈ $1,195.62</p>
+          <p>The balance grows by $195.62, equivalent to an EAR of 19.56%. Multiplying $1,000 by 18% alone gives $180 and misses $15.62 of compounding in this example.</p>
+        </section>
+
+        <section id="statement">
+          <h2>How card statements work</h2>
+          <p>Many U.S. issuers calculate interest daily using balances from the billing cycle. A daily periodic rate is generally the quoted APR divided by 360 or 365, depending on the issuer.</p>
+          <p>When you qualify for a purchase grace period, paying the full statement balance by the due date can avoid interest on new purchases. On a balance that accrues interest, paying only the minimum can stretch repayment and increase total interest.</p>
+          <p>Check the statement for the APR that applies to purchases and other balances, and for the minimum-payment payoff estimate.</p>
+        </section>
+
+        <section id="animation">
+          <h2>Watch the balance grow</h2>
+          <p id="video-description">The silent animation applies 1.5% to the current balance each month. It starts at $1,000, reaches $1,015 at month one and $1,093.44 at month six, and ends at $1,195.62 after twelve months.</p>
+          <video controls preload="metadata" width="640" height="400" aria-describedby="video-description">
+            <source src="assets/card-compounding.mp4" type="video/mp4">
+            <p><a href="assets/card-compounding.mp4">Download the balance animation</a>.</p>
+          </video>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>Worked example adapted from <a href="https://openstax.org/books/principles-finance-2e/pages/8-4-stated-versus-effective-rates">OpenStax Principles of Finance</a>.</p>
+    <p>Card practices from the CFPB’s guides to <a href="https://www.consumerfinance.gov/ask-cfpb/how-does-my-credit-card-company-calculate-the-amount-of-interest-i-owe-en-51/">interest calculations</a>, <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-daily-periodic-rate-on-a-credit-card-en-46/">daily periodic rates</a>, and <a href="https://www.consumerfinance.gov/ask-cfpb/a-box-on-my-credit-card-bill-says-that-i-will-pay-off-the-balance-in-three-years-if-i-pay-a-certain-amount-what-does-that-mean-do-i-have-to-pay-that-much-if-i-pay-that-much-and-make-new-purchases-will-i-still-owe-nothing-after-three-years-en-36/">minimum payments</a>.</p>
+  </footer>
+</body>
+</html>

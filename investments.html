@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APR &amp; EAR | Investments</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="site-name" href="index.html">APR &amp; EAR</a>
+      <nav aria-label="Main navigation">
+        <ul class="site-links">
+          <li><a href="index.html">Basics</a></li>
+          <li><a href="credit-cards.html">Credit Cards</a></li>
+          <li><a href="investments.html" aria-current="page">Investments</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- ChatGPT assisted with helping me to understand how to explain these topics in my own words.-->
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="panel intro">
+      <h1>Compounding an investment.</h1>
+
+      <p class="lead">How often interest is added changes what a fixed-rate investment earns over a year.</p>
+      <button type="button" id="graph-button" aria-controls="graph" aria-expanded="false" hidden>Show graph</button>
+      <figure class="graph" id="graph">
+        <img src="assets/investment-yield.png" srcset="assets/investment-yield@2x.png 2x"
+          width="640" height="400" alt="At 10% APR, EAR rises from 10.00% annually to 10.38% quarterly, 10.47% monthly, and 10.52% daily.">
+        <figcaption>Effective annual rates for four compounding schedules at the same 10% APR.</figcaption>
+      </figure>
+    </header>
+
+    <div class="page-layout">
+      <nav class="panel page-nav" aria-labelledby="contents-heading">
+        <h2 id="contents-heading">On this page</h2>
+        <ul>
+          <li><a href="#investment">Follow a $1,000 investment</a></li>
+          <li><a href="#frequency">Compare compounding schedules</a></li>
+          <li><a href="#apy">Read the APY</a></li>
+        </ul>
+      </nav>
+
+      <article class="panel lesson" aria-label="Investment compounding examples">
+        <section id="investment">
+          <h2>Follow a $1,000 investment</h2>
+          <p>Suppose $1,000 earns a fixed nominal rate of 10% for one year, with interest left in the account. With annual compounding, the interest posts once and the year-end balance is $1,100. With monthly compounding, interest posts twelve times and each credit starts earning interest too.</p>
+          <p class="formula">$1,000 × (1 + 0.10 ÷ 12)<sup>12</sup> ≈ $1,104.71</p>
+          <p>The monthly schedule earns $104.71 on $1,000, equivalent to a 10.47% EAR.</p>
+        </section>
+
+        <section id="frequency">
+          <h2>Compare compounding schedules</h2>
+          <table>
+            <caption>One year at a 10% nominal APR</caption>
+            <thead>
+              <tr><th scope="col">Compounding</th><th scope="col">EAR</th><th scope="col">Year-end balance</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Annual</th><td>10.00%</td><td>$1,100.00</td></tr>
+              <tr><th scope="row">Quarterly</th><td>10.38%</td><td>$1,103.81</td></tr>
+              <tr><th scope="row">Monthly</th><td>10.47%</td><td>$1,104.71</td></tr>
+              <tr><th scope="row">Daily</th><td>10.52%</td><td>$1,105.16</td></tr>
+            </tbody>
+          </table>
+          <p>At a fixed positive APR, compounding more often increases the EAR. To compare quotes with different rates and schedules, convert both to an effective annual rate first.</p>
+        </section>
+
+        <section id="apy">
+          <h2>Read the APY</h2>
+          <p>U.S. deposit accounts show an annual percentage yield (APY). It expresses the interest earned relative to the principal on an annual basis. In this one-year example, an annual increase of $104.71 on $1,000 corresponds to an APY of about 10.47%.</p>
+          <p>The example uses a fixed rate, reinvested interest, and zero fees or withdrawals.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="wrap site-footer">
+    <!-- ChatGPT assisted with adapting this example from this source.-->
+    <p>Worked example adapted from <a href="https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-1-exponential-functions">OpenStax Algebra and Trigonometry 2e, section 6.1</a>. APY reference from the <a href="https://www.consumerfinance.gov/rules-policy/regulations/1030/a/">Consumer Financial Protection Bureau</a>.</p>
+  </footer>
+</body>
+</html>
